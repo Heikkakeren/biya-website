@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>untuk biya tersayang 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="confetti" id="confetti"></div>
+
+    <!-- navigasi minimalis -->
+    <nav class="navbar">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">home</a></li>
+            <li><a href="galeri.html">galeri</a></li>
+            <li><a href="game.html">main yuk</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>halo biya 💕</h1>
+        <img src="biya.png" alt="foto biya" class="profile-pic">
+
+        <!-- pemutar musik -->
+        <div class="music-player">
+            <audio id="bgMusic" loop>
+                <source src="lovee.mp3" type="audio/mpeg">
+                browsermu ga support audio :(
+            </audio>
+            <button id="playPauseBtn" class="play-pause-btn">▶️</button>
+        </div>
+
+        <!-- teks cinta bergantian -->
+        <div class="love-text" id="loveText">
+            semangat ya biya, kamu hebat banget
+        </div>
+
+        <p class="note-from">dari: radza, yang selalu nungguin kamu 😘</p>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // confetti saat halaman dibuka
+        document.addEventListener('DOMContentLoaded', () => {
+            createConfetti();
+            startLoveTextRotation();
+            setupMusicPlayer();
+            setupMobileNav();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>main klik hati 💘</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-toggle" id="navToggle">☰</div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">home</a></li>
+            <li><a href="galeri.html">galeri</a></li>
+            <li><a href="game.html">main yuk</a></li>
+        </ul>
+    </nav>
+
+    <div class="container game">
+        <h1>klik hatinya biya! 💘</h1>
+        <p class="game-instruction">klik hati yang muncul buat dapetin kata-kata manis!</p>
+        <div id="gameArea"></div>
+        <div class="message-bubble" id="messageBubble">ayo klik hatinya~</div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setupMobileNav();
+            startHeartGame();
+        });
+    </script>
+</body>
+</html>
